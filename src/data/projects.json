@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Project Alpha",
+    "description": "A full-stack web application for managing distributed task queues with real-time monitoring.",
+    "tags": ["TypeScript", "React", "Node.js", "Redis"],
+    "github": "https://github.com/isaaxh/project-alpha"
+  },
+  {
+    "name": "CLI Toolkit",
+    "description": "A collection of CLI utilities for automating development workflows and code generation.",
+    "tags": ["Go", "Cobra", "YAML"],
+    "github": "https://github.com/isaaxh/cli-toolkit"
+  },
+  {
+    "name": "Data Pipeline",
+    "description": "An ETL pipeline for processing and transforming large datasets with configurable adapters.",
+    "tags": ["Python", "Apache Beam", "BigQuery"],
+    "github": "https://github.com/isaaxh/data-pipeline"
+  },
+  {
+    "name": "Static Site Generator",
+    "description": "A minimal static site generator built from scratch, focusing on speed and simplicity.",
+    "tags": ["Rust", "Markdown", "Tera"],
+    "github": "https://github.com/isaaxh/ssg"
+  },
+  {
+    "name": "Chat Platform",
+    "description": "Real-time chat application with end-to-end encryption and message search.",
+    "tags": ["TypeScript", "WebSocket", "PostgreSQL"],
+    "github": "https://github.com/isaaxh/chat-platform"
+  },
+  {
+    "name": "Mobile Finance App",
+    "description": "Cross-platform mobile app for personal budget tracking and expense categorization.",
+    "tags": ["React Native", "Expo", "Firebase"],
+    "github": "https://github.com/isaaxh/finance-app"
+  }
+]

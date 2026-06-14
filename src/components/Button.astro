@@ -2,18 +2,19 @@
 import { cn } from "../lib/utils";
 
 interface Props {
-  variant?: "filled" | "outlined";
+  variant?: "default" | "outline" | "ghost";
   href?: string;
   class?: string;
 }
 
-const { variant = "filled", href, class: className = "" } = Astro.props;
+const { variant = "default", href, class: className = "" } = Astro.props;
 
-const base = "inline-flex items-center justify-center rounded-md px-6 py-3 font-mono text-sm uppercase tracking-wider transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+const base = "inline-flex items-center justify-center rounded-full px-6 py-2.5 font-body text-sm font-semibold tracking-wide transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:opacity-50 disabled:pointer-events-none hover:-translate-y-0.5";
 
 const variants = {
-  filled: "bg-accent text-background hover:bg-accent-hover",
-  outlined: "border border-border text-text-primary hover:border-accent hover:text-accent",
+  default: "bg-primary text-white shadow-md hover:bg-primary-hover hover:shadow-lg",
+  outline: "border border-border bg-card/50 text-foreground hover:border-primary hover:text-primary",
+  ghost: "text-muted-foreground hover:text-primary hover:bg-secondary/50",
 };
 
 const classes = cn(base, variants[variant], className);

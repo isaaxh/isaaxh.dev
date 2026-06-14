@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="8" fill="oklch(17% 0.008 285)"/>
+  <circle cx="200" cy="160" r="60" fill="oklch(24% 0.01 285)"/>
+  <ellipse cx="200" cy="320" rx="100" ry="70" fill="oklch(24% 0.01 285)"/>
+  <text x="200" y="390" text-anchor="middle" font-family="monospace" font-size="12" fill="oklch(65% 0.01 85)">Photo</text>
+</svg>
