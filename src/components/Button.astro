@@ -1,0 +1,30 @@
+---
+import { cn } from "../lib/utils";
+
+interface Props {
+  variant?: "filled" | "outlined";
+  href?: string;
+  class?: string;
+}
+
+const { variant = "filled", href, class: className = "" } = Astro.props;
+
+const base = "inline-flex items-center justify-center rounded-md px-6 py-3 font-mono text-sm uppercase tracking-wider transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+
+const variants = {
+  filled: "bg-accent text-background hover:bg-accent-hover",
+  outlined: "border border-border text-text-primary hover:border-accent hover:text-accent",
+};
+
+const classes = cn(base, variants[variant], className);
+---
+
+{href ? (
+  <a href={href} class={classes}>
+    <slot />
+  </a>
+) : (
+  <button class={classes}>
+    <slot />
+  </button>
+)}
