@@ -2,10 +2,12 @@
 
 ## Phase 0 — Project Scaffolding
 
-- Initialize Astro project with Tailwind CSS integration
+- Initialize Astro project with **Tailwind CSS v4** (CSS-first `@theme` config, not v3 `tailwind.config.ts`)
 - Set up project structure (pages, components, layouts directories)
-- Configure Tailwind with dark theme as default
+- Configure Tailwind v4 with dark theme as default using `@theme` and `@custom-variant` in CSS
 - Install and configure `@astrojs/react` + Framer Motion
+- Install and configure Inter + JetBrains Mono via Google Fonts (self-hosted `<link>` in layout `<head>` or `@fontsource/inter` + `@fontsource/jetbrains-mono` npm packages)
+- Create `lib/utils.ts` with `cn()` utility (clsx + tailwind-merge)
 - Create base layout with navigation and footer
 
 ## Phase 1 — Layout & Navigation
@@ -62,6 +64,7 @@ Each page built with content as static Markdown/component files (no CMS):
 - **Signature:** Monospace type accent ties design to developer's world
 - **Tailwind v4:** CSS-first `@theme` config, semantic tokens, `cn()` utility
 - **No theme toggle:** Dark is default and only mode
+- **Font loading:** Self-host Inter + JetBrains Mono via `@fontsource/inter` and `@fontsource/jetbrains-mono` npm packages (no Google Fonts CDN dependency, better performance and privacy)
 - **Content max-width:** 1152px
 - **Spacing base unit:** 4px
 - **Git repo:** Initialize from the start
